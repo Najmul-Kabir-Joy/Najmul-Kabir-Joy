@@ -1,67 +1,62 @@
-<div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Md. Najmul Kabir, full-stack developer" />
-</div>
+# Md. Najmul Kabir
 
-<p align="center">
-  <a href="https://devnajmul.netlify.app/"><img src="./assets/button-portfolio.svg" height="36" alt="Portfolio" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/najmul-kabir-116aa2159/"><img src="./assets/button-linkedin.svg" height="36" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="https://github.com/Najmul-Kabir-Joy?tab=repositories"><img src="./assets/button-repos.svg" height="36" alt="Repositories" /></a>
-</p>
+**Full-Stack AI Product Engineer** · Dhaka, Bangladesh
 
-<img src="./assets/heading-about.svg" width="100%" alt="About me" />
+I have 5+ years of software engineering experience building SaaS and enterprise applications. My foundation is frontend architecture with React and TypeScript, and I work across APIs, data, integrations, and deployment to ship complete products. Today I focus on conversational and voice AI that turns customer conversations into finished work, like a booked appointment or a confirmed order.
 
-```ts
-const najmul = {
-  role: "Full-Stack Developer",
-  company: "SuperAnnotate AI",
-  location: "Dhaka, Bangladesh",
-  web: ["TypeScript", "Next.js", "React", "Tailwind CSS"],
-  server: ["Node.js", "Express", "MongoDB"],
-  mobile: ["React Native", "Expo"],
-  portfolio: "https://devnajmul.netlify.app",
-};
-```
+[LinkedIn](https://www.linkedin.com/in/najmul-kabir-116aa2159/) · [My AI Receptionist](https://nela-ai-receptionist.vercel.app) · [RelayOps](https://relayops-web.vercel.app)
 
-<img src="./assets/heading-stack.svg" width="100%" alt="Tech stack" />
+## Experience
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,bootstrap,vite,nodejs,express,mongodb,firebase,graphql,vitest,jest,git,github&perline=9" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, HTML, CSS, Bootstrap, Vite, Node.js, Express, MongoDB, Firebase, GraphQL, Vitest, Jest, Git and GitHub" />
-</p>
+- **Software Engineer, SuperAnnotate AI** (current). I contribute to SME Careers, an AI-powered recruitment and workforce automation platform.
+- **UJET.CX** (previous). I worked on enterprise cloud contact-center products.
 
-<img src="./assets/heading-stats.svg" width="100%" alt="GitHub at a glance" />
+Across both: SaaS development, frontend architecture, micro-frontends, reusable components, API integrations, automated testing, and end-to-end feature delivery.
 
-<p align="center">
-  <img src="./assets/stats.svg" width="410" alt="GitHub activity summary" />
-  <img src="./assets/languages.svg" width="410" alt="Most used languages" />
-</p>
+## What I'm building
 
-<p align="center">
-  <img src="./assets/snake.svg" width="100%" alt="Contribution graph with a snake eating the active days" />
-</p>
+### My AI Receptionist
 
-<img src="./assets/heading-projects.svg" width="100%" alt="Featured projects" />
+A voice AI receptionist for appointment-based businesses. It answers calls, answers questions about the business, and books, reschedules, or cancels appointments in Google Calendar. Owners manage business details and review calls in a dashboard.
 
-<p align="center">
-  <a href="https://github.com/Najmul-Kabir-Joy/movie-watchlist"><img src="./assets/project-movie-watchlist.svg" width="410" alt="Movie Watchlist" /></a>
-  <a href="https://github.com/Najmul-Kabir-Joy/muskil-aasan-mobile"><img src="./assets/project-muskil-aasan-mobile.svg" width="410" alt="Muskil Aasan" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/Najmul-Kabir-Joy/Watch-Fusion"><img src="./assets/project-watch-fusion.svg" width="410" alt="Watch Fusion" /></a>
-  <a href="https://github.com/Najmul-Kabir-Joy/BHROMONPOTH-TRAVELS-Client"><img src="./assets/project-bhromonpoth-travels-client.svg" width="410" alt="Bhromon Poth Travels" /></a>
-</p>
+- Real-time voice pipeline (speech-to-text, LLM, text-to-speech) on LiveKit, reachable by phone over SIP or from the browser.
+- The model acts through tools but cannot change data alone: every booking change needs the caller's confirmation, and idempotent calendar writes prevent double-booking.
+- Multi-tenant workspaces enforced with Postgres row-level security and covered by database tests.
 
-<img src="./assets/heading-connect.svg" width="100%" alt="Let's connect" />
+**Stack:** TypeScript, Python, Next.js, React, Tailwind CSS, LiveKit Agents, OpenAI, Deepgram, ElevenLabs, Supabase, Google Calendar API, Vercel<br>
+**Status:** Working product with a public browser call demo; early access is open.<br>
+**See it:** [nela-ai-receptionist.vercel.app](https://nela-ai-receptionist.vercel.app)
 
-<p align="center">
-  Have an idea or a project in mind? Reach me through my portfolio or on LinkedIn.
-</p>
+### RelayOps
 
-<p align="center">
-  <a href="https://devnajmul.netlify.app/"><img src="./assets/button-portfolio.svg" height="36" alt="Portfolio" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/najmul-kabir-116aa2159/"><img src="./assets/button-linkedin.svg" height="36" alt="LinkedIn" /></a>
-</p>
+An AI customer operations platform for small businesses, starting with Bangladeshi social-commerce sellers on Facebook. Their customers ask about products and delivery in Messenger, in Bangla, English, or Banglish, and orders get lost in chat threads. RelayOps answers those messages, captures structured orders, and hands conversations to staff when a person is needed.
 
-<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
+- Reliable Messenger processing: duplicate-safe webhook intake and a worker that replies in order per conversation, with retries and a failed-message queue.
+- The AI proposes and the server decides: the API re-checks prices, stock, and order details before confirming an order.
+- Product identification from customer photos: low-cost matching runs first, and a vision model only re-ranks a short list.
+
+**Stack:** TypeScript, Next.js, Tailwind CSS, Express, Prisma, PostgreSQL, Supabase, OpenAI, Gemini, Docker, Vitest, Playwright<br>
+**Status:** Messenger is the first channel, in a restricted release while Meta app review and merchant onboarding are completed. WhatsApp, Instagram, and web chat are planned.<br>
+**See it:** [relayops-web.vercel.app](https://relayops-web.vercel.app)
+
+### Also exploring
+
+[**Muskil Aasan**](https://github.com/Najmul-Kabir-Joy/muskil-aasan-mobile): a React Native and Expo prototype of a micro-job marketplace for Dhaka. The interface uses mock data; there is no backend yet.
+
+## Engineering focus
+
+- **Frontend:** product interfaces in React and Next.js, component systems, and micro-frontends.
+- **Across the stack:** Node.js APIs, PostgreSQL data models, auth and multi-tenancy, and third-party integrations.
+- **Applied AI:** LLM tool calling, real-time voice, image understanding, and human handoff, with business rules enforced on the server.
+
+**Technologies**
+
+- **Languages:** TypeScript, JavaScript, Python
+- **Frontend:** React, Next.js, Tailwind CSS, Zustand
+- **Backend and data:** Node.js, Express, PostgreSQL, Supabase, Prisma
+- **AI and voice:** OpenAI, Gemini, LiveKit, Deepgram, ElevenLabs
+- **Testing and delivery:** Jest, Vitest, Cypress, Playwright, GitHub Actions, Docker, Vercel
+
+## Get in touch
+
+I'm interested in remote full-stack, product engineering, and applied AI roles. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/najmul-kabir-116aa2159/).
