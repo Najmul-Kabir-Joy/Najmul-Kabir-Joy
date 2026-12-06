@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://devnajmul.netlify.app/"><img src="./assets/button-portfolio.svg" height="36" alt="Portfolio" /></a>
   &nbsp;
-  <a href="https://twitter.com/md_najmulkabir"><img src="./assets/button-twitter.svg" height="36" alt="X / Twitter" /></a>
+  <a href="https://www.linkedin.com/in/najmul-kabir-116aa2159/"><img src="./assets/button-linkedin.svg" height="36" alt="LinkedIn" /></a>
   &nbsp;
   <a href="https://github.com/Najmul-Kabir-Joy?tab=repositories"><img src="./assets/button-repos.svg" height="36" alt="Repositories" /></a>
 </p>
@@ -55,13 +55,13 @@ const najmul = {
 <img src="./assets/heading-connect.svg" width="100%" alt="Let's connect" />
 
 <p align="center">
-  Have an idea or a project in mind? Reach me through my portfolio or on X.
+  Have an idea or a project in mind? Reach me through my portfolio or on LinkedIn.
 </p>
 
 <p align="center">
   <a href="https://devnajmul.netlify.app/"><img src="./assets/button-portfolio.svg" height="36" alt="Portfolio" /></a>
   &nbsp;
-  <a href="https://twitter.com/md_najmulkabir"><img src="./assets/button-twitter.svg" height="36" alt="X / Twitter" /></a>
+  <a href="https://www.linkedin.com/in/najmul-kabir-116aa2159/"><img src="./assets/button-linkedin.svg" height="36" alt="LinkedIn" /></a>
 </p>
 
 <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />

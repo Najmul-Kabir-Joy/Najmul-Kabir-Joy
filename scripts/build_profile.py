@@ -51,7 +51,7 @@ HEADINGS = {
 # Link buttons: file name, label, icon.
 BUTTONS = [
     ("portfolio", "Portfolio", "globe"),
-    ("twitter", "X / Twitter", "x"),
+    ("linkedin", "LinkedIn", "linkedin"),
     ("repos", "Repositories", "repo"),
 ]
 
@@ -169,13 +169,13 @@ ICONS = {
     "repo": '<rect x="3" y="2" width="10" height="12" rx="1.6"/><path d="M6 2v12M8.5 5.5h2.2M8.5 8h2.2"/>',
     "clock": '<circle cx="8" cy="8" r="6"/><path d="M8 4.6V8l2.4 1.5"/>',
     "globe": '<circle cx="8" cy="8" r="6.2"/><ellipse cx="8" cy="8" rx="2.7" ry="6.2"/><path d="M1.8 8h12.4"/>',
-    "x": '<path d="M3.2 3l9.6 10M12.8 3L3.2 13" stroke-width="1.9"/>',
+    "linkedin": '<rect x="1.5" y="1.5" width="13" height="13" rx="2.5"/><path d="M5 7v4.5M8 11.5V7m0 2.2c0-1.3.8-2.2 1.9-2.2s1.6.8 1.6 2v2.5"/><circle cx="5" cy="4.8" r=".35" fill="currentColor"/>',
 }
 
 
 def icon(name, x, y, size=16, color=A1):
     return (
-        f'<g transform="translate({x} {y}) scale({num(size / 16)})" stroke="{color}" '
+        f'<g transform="translate({x} {y}) scale({num(size / 16)})" stroke="{color}" color="{color}" '
         f'stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">{ICONS[name]}</g>'
     )
 
