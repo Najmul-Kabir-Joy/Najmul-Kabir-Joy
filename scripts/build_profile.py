@@ -33,18 +33,18 @@ GREETING = "HI THERE, I'M"
 
 # Lines the hero types out, one after another.
 TYPED_LINES = [
-    "Full-Stack Developer",
-    "TypeScript · React · Next.js · Node.js",
-    "Building for web and mobile",
+    "Full-Stack AI Product Engineer",
+    "5+ years building SaaS products",
+    "Voice AI · Conversational AI · Automation",
     "Based in Dhaka, Bangladesh",
 ]
 
 # Section headings: file name -> label.
 HEADINGS = {
     "about": "About me",
+    "projects": "What I'm building",
     "stack": "Tech stack",
     "stats": "GitHub at a glance",
-    "projects": "Featured projects",
     "connect": "Let's connect",
 }
 
@@ -55,15 +55,53 @@ BUTTONS = [
     ("repos", "Repositories", "repo"),
 ]
 
-# Project cards. `repo` must be one of your public repositories; the language
-# shown on the card is read from GitHub.
+# Flagship product cards. Both source repositories are private, so these
+# cards describe the products and link to their public sites. Keep every
+# claim limited to what is actually built.
+FLAGSHIPS = [
+    {
+        "slug": "my-ai-receptionist",
+        "title": "My AI Receptionist",
+        "icon": "mic",
+        "status": "Live demo",
+        "subtitle": "Voice AI for business calls and appointments",
+        "blurb": "Answers calls, handles questions about the business, and "
+        "books, reschedules or cancels appointments in Google Calendar.",
+        "highlights": [
+            "Real-time voice: speech-to-text, LLM, text-to-speech",
+            "Phone calls over SIP and calls from the browser",
+            "Confirmed, idempotent calendar bookings",
+            "Multi-tenant dashboard secured by Postgres RLS",
+        ],
+        "tags": ["Next.js", "Python", "LiveKit", "OpenAI", "Supabase"],
+    },
+    {
+        "slug": "relayops",
+        "title": "RelayOps",
+        "icon": "chat",
+        "status": "Early release",
+        "subtitle": "AI customer operations for social-commerce SMBs",
+        "blurb": "Answers Facebook Messenger customers in Bangla, English and "
+        "Banglish, captures structured orders and escalates to staff.",
+        "highlights": [
+            "Duplicate-safe webhooks, in-order replies, retries",
+            "Server re-checks prices and stock before orders",
+            "Product matching from customer photos",
+            "Human takeover that blocks stale AI replies",
+        ],
+        "tags": ["Next.js", "Express", "Prisma", "OpenAI", "Gemini"],
+    },
+]
+
+# Smaller cards for public side projects. `repo` must be one of your public
+# repositories; the language shown on the card is read from GitHub.
 PROJECTS = [
     {
-        "repo": "movie-watchlist",
-        "title": "Movie Watchlist",
-        "blurb": "Search TMDB, browse regional releases and keep a personal "
-        "watchlist. Storybook stories, Vitest tests.",
-        "tags": ["React", "Vite", "Vitest"],
+        "repo": "support-investigator",
+        "title": "Support Investigator (in progress)",
+        "blurb": "Support copilot: cited answers from docs and issues via "
+        "hybrid vector search. Foundation built, RAG next.",
+        "tags": ["Next.js", "pgvector", "Drizzle"],
     },
     {
         "repo": "muskil-aasan-mobile",
@@ -71,20 +109,6 @@ PROJECTS = [
         "blurb": "Mobile prototype of a micro-job marketplace for Dhaka: "
         "post a task, compare offers and track the job.",
         "tags": ["Expo", "React Native"],
-    },
-    {
-        "repo": "Watch-Fusion",
-        "title": "Watch Fusion",
-        "blurb": "Full-stack watch store. Customers place and track orders; "
-        "admins manage orders, inventory and reviews.",
-        "tags": ["React", "Express", "MongoDB"],
-    },
-    {
-        "repo": "BHROMONPOTH-TRAVELS-Client",
-        "title": "Bhromon Poth Travels",
-        "blurb": "Travel agency site where visitors explore trips and "
-        "mentors, then book a tour after signing in.",
-        "tags": ["React", "Tailwind", "Firebase"],
     },
 ]
 
@@ -169,6 +193,9 @@ ICONS = {
     "repo": '<rect x="3" y="2" width="10" height="12" rx="1.6"/><path d="M6 2v12M8.5 5.5h2.2M8.5 8h2.2"/>',
     "clock": '<circle cx="8" cy="8" r="6"/><path d="M8 4.6V8l2.4 1.5"/>',
     "globe": '<circle cx="8" cy="8" r="6.2"/><ellipse cx="8" cy="8" rx="2.7" ry="6.2"/><path d="M1.8 8h12.4"/>',
+    "mic": '<rect x="5.5" y="1.5" width="5" height="8.5" rx="2.5"/><path d="M3 7.5a5 5 0 0 0 10 0M8 12.5v2M5.5 14.5h5"/>',
+    "chat": '<path d="M2 3.5A1.5 1.5 0 0 1 3.5 2h9A1.5 1.5 0 0 1 14 3.5v6a1.5 1.5 0 0 1-1.5 1.5H6l-3.5 3z"/><path d="M5 5.5h6M5 8h4"/>',
+    "check": '<path d="M3 8.5l3 3 7-7"/>',
     "linkedin": '<rect x="1.5" y="1.5" width="13" height="13" rx="2.5"/><path d="M5 7v4.5M8 11.5V7m0 2.2c0-1.3.8-2.2 1.9-2.2s1.6.8 1.6 2v2.5"/><circle cx="5" cy="4.8" r=".35" fill="currentColor"/>',
 }
 
@@ -764,6 +791,62 @@ def project_card(project, language):
     return svg(width, height, f'{project["title"]}: {project["blurb"]}', "".join(body), defs, CARD_CSS)
 
 
+def chips(tags, x, y):
+    out = []
+    for tag in tags:
+        text_width = round(len(tag) * 6.5, 1)
+        chip = text_width + 18
+        out.append(
+            f'<rect x="{num(x)}" y="{y}" width="{num(chip)}" height="22" rx="11" fill="{A2}" fill-opacity=".12" '
+            f'stroke="{A2}" stroke-opacity=".4"/>'
+            f'<text x="{num(x + 9)}" y="{y + 15}" textLength="{num(text_width)}" lengthAdjust="spacing" '
+            f'font-family="{MONO}" font-size="10.5" fill="#a5b4fc">{esc(tag)}</text>'
+        )
+        x += chip + 6
+    return "".join(out)
+
+
+def flagship_card(project):
+    width, height = 440, 292
+    defs, frame = card(width, height)
+    status = project["status"].upper()
+    status_width = round(len(status) * 6.6, 1)
+    pill = status_width + 30
+    pill_x = width - 22 - pill
+    body = [
+        frame,
+        icon(project["icon"], 22, 20, 20),
+        f'<text class="t" x="52" y="36" style="font-size:18px">{esc(project["title"])}</text>',
+        f'<rect x="{num(pill_x)}" y="20" width="{num(pill)}" height="22" rx="11" fill="#34d399" fill-opacity=".1" '
+        'stroke="#34d399" stroke-opacity=".45"/>',
+        f'<circle cx="{num(pill_x + 12)}" cy="31" r="3.2" fill="#34d399">'
+        '<animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>',
+        f'<text x="{num(pill_x + 21)}" y="35" textLength="{num(status_width)}" lengthAdjust="spacing" '
+        f'font-family="{MONO}" font-size="10.5" font-weight="600" fill="#6ee7b7">{esc(status)}</text>',
+        f'<text x="22" y="62" font-family="{SANS}" font-size="12.5" font-weight="600" fill="#a5b4fc">'
+        f'{esc(project["subtitle"])}</text>',
+    ]
+    for index, line in enumerate(wrap(project["blurb"], 60, 3)):
+        body.append(
+            f'<text x="22" y="{88 + index * 19}" font-family="{SANS}" font-size="13" fill="#9aa4af">{esc(line)}</text>'
+        )
+    body.append(f'<path d="M22 138.5H{width - 22}" stroke="{LINE}"/>')
+    for index, line in enumerate(project["highlights"]):
+        y = 162 + index * 23
+        body.append(
+            f'<g class="f" style="animation-delay:{0.15 + index * 0.12:.2f}s">'
+            + icon("check", 22, y - 12, 15, "#34d399")
+            + f'<text class="l" x="44" y="{y}" style="font-size:13px">{esc(line)}</text></g>'
+        )
+    body.append(chips(project["tags"], 22, 252))
+    body.append(
+        f'<path d="M{width - 36} 270l10-10m-7 0h7v7" stroke="{MUTED}" stroke-width="1.6" '
+        'stroke-linecap="round" stroke-linejoin="round"/>'
+    )
+    title = f'{project["title"]}: {project["subtitle"]}. {project["blurb"]}'
+    return svg(width, height, title, "".join(body), defs, CARD_CSS)
+
+
 # --------------------------------------------------------------------------
 def main():
     cache = os.environ.get("PROFILE_DATA_CACHE")
@@ -786,6 +869,8 @@ def main():
         files[f"heading-{name}.svg"] = heading(label)
     for name, label, icon_name in BUTTONS:
         files[f"button-{name}.svg"] = button(label, icon_name)
+    for project in FLAGSHIPS:
+        files[f"flagship-{project['slug']}.svg"] = flagship_card(project)
     for project in PROJECTS:
         language = stats["repo_language"].get(project["repo"])
         files[f"project-{project['repo'].lower()}.svg"] = project_card(project, language)
@@ -797,8 +882,15 @@ def main():
         if not target.exists() or target.read_text() != content:
             target.write_text(content)
             changed += 1
+    # Remove cards and buttons that are no longer configured, so a refresh can
+    # never bring back an old project or link.
+    removed = 0
+    for stale in ASSETS.glob("*.svg"):
+        if stale.name not in files:
+            stale.unlink()
+            removed += 1
     summary = {key: stats[key] for key in ("total", "last_year", "active_days", "longest_streak", "public_repos", "since")}
-    print(f"{len(files)} assets built, {changed} changed. {summary}")
+    print(f"{len(files)} assets built, {changed} changed, {removed} removed. {summary}")
 
 
 if __name__ == "__main__":
