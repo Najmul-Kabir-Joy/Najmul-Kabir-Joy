@@ -3,11 +3,11 @@
 </div>
 
 <p align="center">
+  <a href="https://devnajmul.netlify.app/"><img src="./assets/button-portfolio.svg" height="36" alt="Portfolio" /></a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/najmul-kabir-116aa2159/"><img src="./assets/button-linkedin.svg" height="36" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="https://nela-ai-receptionist.vercel.app"><img src="./assets/button-receptionist.svg" height="36" alt="My AI Receptionist" /></a>
-  &nbsp;
-  <a href="https://relayops-web.vercel.app"><img src="./assets/button-relayops.svg" height="36" alt="RelayOps" /></a>
+  <a href="https://github.com/Najmul-Kabir-Joy?tab=repositories"><img src="./assets/button-repos.svg" height="36" alt="Repositories" /></a>
 </p>
 
 <p align="center">
@@ -29,7 +29,9 @@ const najmul = {
 
   strengths: ["Frontend architecture", "Micro-frontends", "Reusable components",
               "API integrations", "Automated testing", "End-to-end delivery"],
-  focus: ["Conversational AI", "Voice AI", "LLM tool calling", "Workflow automation"],
+  focus: ["Conversational AI", "Voice AI", "LLM tool calling", "RAG",
+          "Embeddings and vector search", "Workflow automation"],
+  cloud: ["AWS", "Google Cloud", "Oracle Cloud", "Firebase", "Vercel"],
   building: ["My AI Receptionist", "RelayOps"],
 };
 ```
@@ -42,20 +44,21 @@ const najmul = {
 </p>
 
 <p align="center">
-  <a href="https://github.com/Najmul-Kabir-Joy/movie-watchlist"><img src="./assets/project-movie-watchlist.svg" width="410" alt="Movie Watchlist" /></a>
+  <a href="https://github.com/Najmul-Kabir-Joy/support-investigator"><img src="./assets/project-support-investigator.svg" width="410" alt="Support Investigator (in progress): a copilot for support engineers that will give cited answers from docs and issues using hybrid vector search" /></a>
   <a href="https://github.com/Najmul-Kabir-Joy/muskil-aasan-mobile"><img src="./assets/project-muskil-aasan-mobile.svg" width="410" alt="Muskil Aasan" /></a>
 </p>
 
-<p align="center"><sub>RelayOps starts with Facebook Messenger; WhatsApp, Instagram and web chat are planned. Both product repositories are private, so the cards link to the product sites.</sub></p>
+<p align="center"><sub>RelayOps starts with Facebook Messenger; WhatsApp, Instagram and web chat are planned. The My AI Receptionist and RelayOps repositories are private, so their cards link to the product sites.</sub></p>
 
 <img src="./assets/heading-stack.svg" width="100%" alt="Tech stack" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,tailwind,nodejs,express,postgres,supabase,prisma,docker,jest,vitest,cypress,githubactions,vercel,git&perline=9" alt="TypeScript, JavaScript, Python, React, Next.js, Tailwind CSS, Node.js, Express, PostgreSQL, Supabase, Prisma, Docker, Jest, Vitest, Cypress, GitHub Actions, Vercel and Git" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,tailwind,nodejs,express,postgres,supabase,prisma,firebase,aws,gcp,vercel,docker,githubactions,jest,vitest,cypress,git&perline=11" alt="TypeScript, JavaScript, Python, React, Next.js, Tailwind CSS, Node.js, Express, PostgreSQL, Supabase, Prisma, Firebase, AWS, Google Cloud, Vercel, Docker, GitHub Actions, Jest, Vitest, Cypress and Git" />
 </p>
 
 <p align="center">
-  <b>AI and voice:</b> OpenAI · Gemini · LiveKit · Deepgram · ElevenLabs · LLM tool calling · Vision models
+  <b>AI and voice:</b> OpenAI · Gemini · LiveKit · Deepgram · ElevenLabs · LLM tool calling · RAG · Embeddings · Vector databases (pgvector) · Vision models<br />
+  <b>Cloud and real-time:</b> AWS · Google Cloud · Oracle Cloud · Firebase · Vercel · Supabase · WebSockets
 </p>
 
 <img src="./assets/heading-stats.svg" width="100%" alt="GitHub at a glance" />
@@ -77,9 +80,9 @@ const najmul = {
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/najmul-kabir-116aa2159/"><img src="./assets/button-linkedin.svg" height="36" alt="LinkedIn" /></a>
+  <a href="https://devnajmul.netlify.app/"><img src="./assets/button-portfolio.svg" height="36" alt="Portfolio" /></a>
   &nbsp;
-  <a href="https://github.com/Najmul-Kabir-Joy?tab=repositories"><img src="./assets/button-repos.svg" height="36" alt="Repositories" /></a>
+  <a href="https://www.linkedin.com/in/najmul-kabir-116aa2159/"><img src="./assets/button-linkedin.svg" height="36" alt="LinkedIn" /></a>
 </p>
 
 <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />

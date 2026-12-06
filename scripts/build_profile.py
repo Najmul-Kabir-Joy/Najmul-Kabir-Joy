@@ -50,9 +50,8 @@ HEADINGS = {
 
 # Link buttons: file name, label, icon.
 BUTTONS = [
+    ("portfolio", "Portfolio", "globe"),
     ("linkedin", "LinkedIn", "linkedin"),
-    ("receptionist", "My AI Receptionist", "mic"),
-    ("relayops", "RelayOps", "chat"),
     ("repos", "Repositories", "repo"),
 ]
 
@@ -98,11 +97,11 @@ FLAGSHIPS = [
 # repositories; the language shown on the card is read from GitHub.
 PROJECTS = [
     {
-        "repo": "movie-watchlist",
-        "title": "Movie Watchlist",
-        "blurb": "Search TMDB, browse regional releases and keep a personal "
-        "watchlist. Storybook stories, Vitest tests.",
-        "tags": ["React", "Zustand", "Vitest"],
+        "repo": "support-investigator",
+        "title": "Support Investigator (in progress)",
+        "blurb": "Support copilot: cited answers from docs and issues via "
+        "hybrid vector search. Foundation built, RAG next.",
+        "tags": ["Next.js", "pgvector", "Drizzle"],
     },
     {
         "repo": "muskil-aasan-mobile",
