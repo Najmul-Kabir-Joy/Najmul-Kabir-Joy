@@ -3,11 +3,11 @@
 </div>
 
 <p align="center">
-  <a href="https://devnajmul.netlify.app/"><img src="./assets/button-portfolio.svg" height="44" alt="Portfolio" /></a>
+  <a href="https://devnajmul.netlify.app/"><img src="./assets/button-portfolio.svg" height="36" alt="Portfolio" /></a>
   &nbsp;
-  <a href="https://twitter.com/md_najmulkabir"><img src="./assets/button-twitter.svg" height="44" alt="X / Twitter" /></a>
+  <a href="https://twitter.com/md_najmulkabir"><img src="./assets/button-twitter.svg" height="36" alt="X / Twitter" /></a>
   &nbsp;
-  <a href="https://github.com/Najmul-Kabir-Joy?tab=repositories"><img src="./assets/button-repos.svg" height="44" alt="Repositories" /></a>
+  <a href="https://github.com/Najmul-Kabir-Joy?tab=repositories"><img src="./assets/button-repos.svg" height="36" alt="Repositories" /></a>
 </p>
 
 <img src="./assets/heading-about.svg" width="100%" alt="About me" />
@@ -59,9 +59,9 @@ const najmul = {
 </p>
 
 <p align="center">
-  <a href="https://devnajmul.netlify.app/"><img src="./assets/button-portfolio.svg" height="44" alt="Portfolio" /></a>
+  <a href="https://devnajmul.netlify.app/"><img src="./assets/button-portfolio.svg" height="36" alt="Portfolio" /></a>
   &nbsp;
-  <a href="https://twitter.com/md_najmulkabir"><img src="./assets/button-twitter.svg" height="44" alt="X / Twitter" /></a>
+  <a href="https://twitter.com/md_najmulkabir"><img src="./assets/button-twitter.svg" height="36" alt="X / Twitter" /></a>
 </p>
 
 <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
